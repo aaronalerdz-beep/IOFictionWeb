@@ -1,0 +1,17 @@
+.div-team {
+  display: flex;
+  gap: 4vw;
+  padding: 20px;
+}
+
+.img-team {
+  width: 30vw;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.5s ease;
+}
+
+.img-team:hover {
+  transform: scale(1.1);
+}
